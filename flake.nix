@@ -22,7 +22,7 @@
               [ "https://download.mooncakes.io" ]
               args.url;
           });
-        }) { version = "latest"; };
+        }) { version = "0.32.1"; };
     in
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
       systems = [
